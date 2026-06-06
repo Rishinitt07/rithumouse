@@ -72,8 +72,8 @@ body {
   /* height set by SVG aspect ratio */
 }
 
-/* MOCHI WALKER — absolutely positioned over the canvas */
-#mochiWalker {
+/* rithu WALKER — absolutely positioned over the canvas */
+#rithuWalker {
   position: absolute;
   z-index: 20;
   pointer-events: none;
@@ -119,13 +119,13 @@ body {
   border-top:11px solid #E0D5D0;
 }
 
-/* Mochi SVG wrapper */
-#mochiSvgWrap {
+/* rithu SVG wrapper */
+#rithuSvgWrap {
   cursor: pointer;
   pointer-events: all;
   filter: drop-shadow(0 5px 12px rgba(0,0,0,0.18));
 }
-#mochiSvgWrap:hover { filter: drop-shadow(0 5px 12px rgba(0,0,0,0.18)) brightness(1.05); }
+#rithuSvgWrap:hover { filter: drop-shadow(0 5px 12px rgba(0,0,0,0.18)) brightness(1.05); }
 
 /* WALK LEGS animation */
 @keyframes walkLegs {
@@ -156,17 +156,17 @@ body {
   100%  { transform: rotate(-5deg); }
 }
 
-#mochiBody.walking { animation: walkBody 0.35s ease-in-out infinite; }
-#mochiBody.idle    { animation: idleBob 2.5s ease-in-out infinite; }
-#mochiBody.sleeping{ animation: sleepBob 2.2s ease-in-out infinite; }
-#mochiBody.eating  { animation: eatBob 0.4s ease-in-out infinite; }
+#rithuBody.walking { animation: walkBody 0.35s ease-in-out infinite; }
+#rithuBody.idle    { animation: idleBob 2.5s ease-in-out infinite; }
+#rithuBody.sleeping{ animation: sleepBob 2.2s ease-in-out infinite; }
+#rithuBody.eating  { animation: eatBob 0.4s ease-in-out infinite; }
 
 #legL.walking { animation: walkLegs 0.35s ease-in-out infinite; transform-origin: top center; }
 #legR.walking { animation: walkLegsR 0.35s ease-in-out infinite; transform-origin: top center; }
 #legL.idle,#legR.idle,#legL.sleeping,#legR.sleeping { animation: none; }
 
 /* flip direction */
-#mochiSvgWrap.flipped { transform: scaleX(-1); }
+#rithuSvgWrap.flipped { transform: scaleX(-1); }
 
 /* ZZZ */
 .zzz-el {
@@ -484,11 +484,11 @@ body {
       <circle cx="414" cy="196" r="3" fill="#FFEB3B" opacity="0.9"/>
     </svg>
 
-    <!-- MOCHI WALKER (absolutely positioned) -->
-    <div id="mochiWalker">
+    <!-- rithu WALKER (absolutely positioned) -->
+    <div id="rithuWalker">
       <div class="speech-bubble" id="speechBubble">Hiii! 💕</div>
-      <div id="mochiSvgWrap" onclick="onPetClick()">
-        <svg id="mochiBody" class="idle" viewBox="0 0 180 220" width="100" xmlns="http://www.w3.org/2000/svg">
+      <div id="rithuSvgWrap" onclick="onPetClick()">
+        <svg id="rithuBody" class="idle" viewBox="0 0 180 220" width="100" xmlns="http://www.w3.org/2000/svg">
 
           <!-- TAIL -->
           <path d="M136 174 Q168 180 173 198 Q175 210 164 208" stroke="#B07850" stroke-width="5.5" fill="none" stroke-linecap="round"/>
@@ -608,30 +608,30 @@ body {
 
   <!-- FOOD -->
   <div class="food-section">
-    <h3>🌳 Forest Harvest — Pick a treat for Mochi!</h3>
+    <h3>🌳 Forest Harvest — Pick a treat for rithu!</h3>
     <div class="food-grid">
-      <div class="food-item" onclick="feedMochi('🍎','Apple',10,5)"><span class="food-emoji">🍎</span><span class="food-name">Apple</span></div>
-      <div class="food-item" onclick="feedMochi('🍊','Orange',12,4)"><span class="food-emoji">🍊</span><span class="food-name">Orange</span></div>
-      <div class="food-item" onclick="feedMochi('🍋','Lemon',8,3)"><span class="food-emoji">🍋</span><span class="food-name">Lemon</span></div>
-      <div class="food-item" onclick="feedMochi('🍇','Grapes',15,6)"><span class="food-emoji">🍇</span><span class="food-name">Grapes</span></div>
-      <div class="food-item" onclick="feedMochi('🍓','Strawberry',9,5)"><span class="food-emoji">🍓</span><span class="food-name">Berry</span></div>
-      <div class="food-item" onclick="feedMochi('🍑','Peach',11,4)"><span class="food-emoji">🍑</span><span class="food-name">Peach</span></div>
-      <div class="food-item" onclick="feedMochi('🥕','Carrot',7,7)"><span class="food-emoji">🥕</span><span class="food-name">Carrot</span></div>
-      <div class="food-item" onclick="feedMochi('🌰','Chestnut',6,3)"><span class="food-emoji">🌰</span><span class="food-name">Nut</span></div>
+      <div class="food-item" onclick="feedrithu('🍎','Apple',10,5)"><span class="food-emoji">🍎</span><span class="food-name">Apple</span></div>
+      <div class="food-item" onclick="feedrithu('🍊','Orange',12,4)"><span class="food-emoji">🍊</span><span class="food-name">Orange</span></div>
+      <div class="food-item" onclick="feedrithu('🍋','Lemon',8,3)"><span class="food-emoji">🍋</span><span class="food-name">Lemon</span></div>
+      <div class="food-item" onclick="feedrithu('🍇','Grapes',15,6)"><span class="food-emoji">🍇</span><span class="food-name">Grapes</span></div>
+      <div class="food-item" onclick="feedrithu('🍓','Strawberry',9,5)"><span class="food-emoji">🍓</span><span class="food-name">Berry</span></div>
+      <div class="food-item" onclick="feedrithu('🍑','Peach',11,4)"><span class="food-emoji">🍑</span><span class="food-name">Peach</span></div>
+      <div class="food-item" onclick="feedrithu('🥕','Carrot',7,7)"><span class="food-emoji">🥕</span><span class="food-name">Carrot</span></div>
+      <div class="food-item" onclick="feedrithu('🌰','Chestnut',6,3)"><span class="food-emoji">🌰</span><span class="food-name">Nut</span></div>
     </div>
   </div>
 
   <!-- ACTIONS -->
   <div class="actions">
     <button class="action-btn btn-sleep" onclick="toggleSleep()">😴 <span id="sleepBtnTxt">Tuck In</span></button>
-    <button class="action-btn btn-play"  onclick="playWithMochi()">🎀 Play</button>
-    <button class="action-btn btn-pet"   onclick="onPetClick()">🤗 Pet Mochi</button>
-    <button class="action-btn btn-call"  onclick="callMochi()">📢 Call Home</button>
+    <button class="action-btn btn-play"  onclick="playWithrithu()">🎀 Play</button>
+    <button class="action-btn btn-pet"   onclick="onPetClick()">🤗 Pet rithu</button>
+    <button class="action-btn btn-call"  onclick="callrithu()">📢 Call Home</button>
   </div>
 
   <!-- DIARY -->
   <div class="diary" id="diary">
-    <p>🌿 Mochi's diary — watch her explore the forest!</p>
+    <p>🌿 rithu's diary — watch her explore the forest!</p>
   </div>
 
 </div><!-- scene-wrap -->
@@ -647,9 +647,9 @@ const S = {
 
 // ─── DOM REFS ─────────────────────────────────────────────────────────────────
 const canvas     = document.getElementById('gameCanvas');
-const walker     = document.getElementById('mochiWalker');
-const svgWrap    = document.getElementById('mochiSvgWrap');
-const body       = document.getElementById('mochiBody');
+const walker     = document.getElementById('rithuWalker');
+const svgWrap    = document.getElementById('rithuSvgWrap');
+const body       = document.getElementById('rithuBody');
 const legL       = document.getElementById('legL');
 const legR       = document.getElementById('legR');
 const bubble     = document.getElementById('speechBubble');
@@ -658,9 +658,9 @@ const winGlowL   = document.getElementById('winGlowL');
 const winGlowR   = document.getElementById('winGlowR');
 
 // ─── WORLD COORDS (relative to canvas, %) ────────────────────────────────────
-// Mochi size in px (relative to canvas width)
-function mochiW(){ return canvas.offsetWidth * 0.14; }  // ~100px on 720
-function mochiH(){ return mochiW() * 2.2; }
+// rithu size in px (relative to canvas width)
+function rithuW(){ return canvas.offsetWidth * 0.14; }  // ~100px on 720
+function rithuH(){ return rithuW() * 2.2; }
 
 // Walkable zones: ground zone + platform
 // Ground: y from 68% to 82% (of canvas height)
@@ -685,8 +685,8 @@ let stateMode = 'idle'; // idle | walking | platform | inside | sleeping | eatin
 function applyPos() {
   const cw = canvas.offsetWidth;
   const ch = canvas.offsetHeight;
-  const mw = mochiW();
-  const mh = mochiH();
+  const mw = rithuW();
+  const mh = rithuH();
   const px = pos.x * cw - mw / 2;
   const py = pos.y * ch - mh;
   walker.style.left = px + 'px';
@@ -804,7 +804,7 @@ function setWindowGlow(on) {
 }
 
 // ─── AI BRAIN — AUTONOMOUS BEHAVIOR ──────────────────────────────────────────
-// Mochi decides where to go every N seconds
+// rithu decides where to go every N seconds
 let decisionTimer = null;
 
 function pickNextBehavior() {
@@ -963,7 +963,7 @@ function enterHouse() {
       walker.style.transform = '';
       walker.style.transition = '';
       say('inside');
-      logDiary("Mochi went inside her cozy treehouse 🏡");
+      logDiary("rithu went inside her cozy treehouse 🏡");
       // stay inside for a bit
       const stayMs = 5000 + Math.random() * 8000;
       setTimeout(() => {
@@ -993,7 +993,7 @@ function exitHouse() {
     setWindowGlow(false);
     setAnim('idle');
     say('idle');
-    logDiary("Mochi came back outside 🌿");
+    logDiary("rithu came back outside 🌿");
     onPlatform = true;
     setTimeout(() => descend(), 1200);
   }, 600);
@@ -1014,7 +1014,7 @@ function autoSleep() {
     S.sleeping = true;
     setWindowGlow(true);
     document.getElementById('sleepBtnTxt').textContent = 'Wake Up';
-    logDiary("Mochi tucked herself in for a nap 💤");
+    logDiary("rithu tucked herself in for a nap 💤");
     startSleepRegen();
   }
 }
@@ -1025,7 +1025,7 @@ function startSleepRegen() {
   regenTimer = setInterval(() => {
     S.energy = clamp(S.energy + 4);
     updateBars();
-    if (S.energy >= 100) { wakeUpMochi(); }
+    if (S.energy >= 100) { wakeUprithu(); }
     // zzz
     if (Math.random() < 0.4) spawnZzz();
   }, 1800);
@@ -1054,20 +1054,20 @@ function toggleSleep() {
         enterHouse();
         setWindowGlow(true);
         say('sleep');
-        logDiary("Mochi went to sleep 💤");
+        logDiary("rithu went to sleep 💤");
         startSleepRegen();
       });
     } else {
       say('sleep');
-      logDiary("Mochi went to sleep 💤");
+      logDiary("rithu went to sleep 💤");
       startSleepRegen();
     }
   } else {
-    wakeUpMochi();
+    wakeUprithu();
   }
 }
 
-function wakeUpMochi() {
+function wakeUprithu() {
   S.sleeping = false;
   clearInterval(regenTimer);
   document.getElementById('sleepBtnTxt').textContent = 'Tuck In';
@@ -1075,10 +1075,10 @@ function wakeUpMochi() {
   else { setWindowGlow(false); setAnim('idle'); }
   say('idle');
   setEyes('normal');
-  logDiary("Mochi woke up refreshed! ⚡");
+  logDiary("rithu woke up refreshed! ⚡");
 }
 
-function feedMochi(emoji, name, hungerGain, happyGain) {
+function feedrithu(emoji, name, hungerGain, happyGain) {
   if (S.sleeping) { say('sleep'); return; }
   if (S.eating) return;
   S.eating = true;
@@ -1099,7 +1099,7 @@ function feedMochi(emoji, name, hungerGain, happyGain) {
   }, 2600);
 }
 
-function playWithMochi() {
+function playWithrithu() {
   if (S.sleeping) { say('sleep'); return; }
   if (S.energy < 10) { say('tired'); return; }
   S.energy = clamp(S.energy - 14);
@@ -1124,14 +1124,14 @@ function onPetClick() {
   say('pet', 2500);
   setEyes('happy');
   hearts();
-  if (S.petCount % 5 === 0) logDiary("Mochi is covered in love! 💕");
+  if (S.petCount % 5 === 0) logDiary("rithu is covered in love! 💕");
   setTimeout(() => setEyes('normal'), 2200);
 }
 
-function callMochi() {
+function callrithu() {
   if (S.sleeping) { say('sleep'); return; }
   say('call', 2400);
-  logDiary("Called Mochi home!");
+  logDiary("Called rithu home!");
   if (S.inside) { /* already home, just say hi */ return; }
   cancelWalk();
   goHome(() => {
@@ -1175,7 +1175,7 @@ updateTime();
 
 // ─── INIT ─────────────────────────────────────────────────────────────────────
 function init() {
-  // place mochi on ground center
+  // place rithu on ground center
   pos = { x: 0.5, y: GROUND_Y_MIN + 0.04 };
   applyPos();
   setAnim('idle');
